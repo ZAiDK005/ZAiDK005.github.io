@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T14:07:09.281317+00:00",
+  "generated_at": "2026-12-31T23:18:18.714575+00:00",
   "window_hours": 72,
   "counts": {
     "rbi": null,
@@ -8,7 +8,7 @@
     "gst": 0,
     "itd": 2,
     "mca21": 0,
-    "nse": null,
+    "nse": 0,
     "bse": 0
   }
 }
